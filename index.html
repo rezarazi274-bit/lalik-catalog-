@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7f5">
+  <meta name="description" content="کاتالوگ آنلاین محصولات آرایشی و بهداشتی">
+  <title>بوتیک زیبایی | کاتالوگ آنلاین</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">B</span><span><b>بوتیک زیبایی</b><small>BEAUTY & CARE</small></span></a>
+    <nav><a href="#products">محصولات</a><a href="#about">درباره فروشگاه</a></nav>
+    <button class="cart-trigger" id="cart-open">سبد خرید <span id="cart-count">۰</span></button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">BEAUTY, SIMPLY</span>
+        <h1>زیبایی، با انتخابی<br><em>هوشمندانه</em></h1>
+        <p>محصولات آرایشی و بهداشتی موردعلاقه‌ات را پیدا کن و سفارش خودت را در تلگرام ثبت کن.</p>
+        <a class="primary-link" href="#products">مشاهده محصولات <span>←</span></a>
+      </div>
+      <div class="hero-art"><div class="art-circle"></div><div class="art-label">YOUR DAILY<br>BEAUTY EDIT</div><div class="art-bottle"></div></div>
+    </section>
+    <section class="section-head" id="products">
+      <div><span class="eyebrow">THE COLLECTION</span><h2>محصولات منتخب</h2></div>
+      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="جست‌وجوی محصول یا برند"></label>
+    </section>
+    <div class="filters" id="filters">
+      <button class="filter active" data-category="all">همه محصولات</button>
+      <button class="filter" data-category="skincare">مراقبت پوست</button>
+      <button class="filter" data-category="makeup">آرایشی</button>
+      <button class="filter" data-category="hair">مراقبت مو</button>
+      <button class="filter" data-category="suncare">ضدآفتاب</button>
+      <button class="filter" data-category="fragrance">عطر و خوشبوکننده</button>
+    </div>
+    <section class="product-grid" id="product-grid"><p class="loading">در حال بارگذاری محصولات…</p></section>
+    <section class="about" id="about"><span class="eyebrow">A LITTLE ABOUT US</span><h2>زیبایی با خیال آسوده</h2><p>برای دریافت راهنمایی درباره محصولات و ثبت سفارش، سبد خرید خود را به تلگرام فروشگاه ارسال کنید.</p></section>
+  </main>
+  <footer><span>© <span id="year"></span> بوتیک زیبایی</span><span>با عشق برای زیبایی شما</span></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="سبد خرید">
+    <div class="drawer-head"><h2>سبد خرید شما</h2><button id="cart-close" aria-label="بستن">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty">سبد خرید هنوز خالی است.</p></div>
+    <div class="cart-bottom"><div class="total"><span>مبلغ کل</span><b id="cart-total">۰ تومان</b></div><button class="checkout" id="checkout">ارسال سفارش به تلگرام</button><small>با زدن این دکمه، سفارش در تلگرام برای فروشگاه ارسال می‌شود.</small></div>
+  </aside>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

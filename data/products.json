@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "کرم آبرسان روزانه",
+    "brand": "نمونه برند",
+    "category": "skincare",
+    "price": 450000,
+    "image": "assets/images/products/sample-cream.jpg",
+    "description": "توضیحات محصول را اینجا وارد کنید.",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "سرم ویتامین C",
+    "brand": "نمونه برند",
+    "category": "skincare",
+    "price": 620000,
+    "image": "assets/images/products/sample-perfume.jpg",
+    "description": "توضیحات محصول را اینجا وارد کنید.",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "کرم پودر",
+    "brand": "نمونه برند",
+    "category": "makeup",
+    "price": 780000,
+    "image": "assets/images/products/sample-lipstick.jpg",
+    "description": "توضیحات محصول را اینجا وارد کنید.",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "رژ لب مات",
+    "brand": "نمونه برند",
+    "category": "makeup",
+    "price": 350000,
+    "image": "assets/images/products/sample-mascara.jpg",
+    "description": "توضیحات محصول را اینجا وارد کنید.",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "شامپو تقویت‌کننده",
+    "brand": "نمونه برند",
+    "category": "hair",
+    "price": 290000,
+    "image": "assets/images/products/sample-foundation.jpg",
+    "description": "توضیحات محصول را اینجا وارد کنید.",
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "ماسک مو",
+    "brand": "نمونه برند",
+    "category": "hair",
+    "price": 410000,
+    "image": "assets/images/products/sample-cream.jpg",
+    "description": "توضیحات محصول را اینجا وارد کنید.",
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "ضدآفتاب SPF50",
+    "brand": "نمونه برند",
+    "category": "suncare",
+    "price": 520000,
+    "image": "assets/images/products/sample-perfume.jpg",
+    "description": "توضیحات محصول را اینجا وارد کنید.",
+    "available": true
+  },
+  {
+    "id": 8,
+    "name": "بادی اسپلش",
+    "brand": "نمونه برند",
+    "category": "fragrance",
+    "price": 390000,
+    "image": "assets/images/products/sample-lipstick.jpg",
+    "description": "توضیحات محصول را اینجا وارد کنید.",
+    "available": true
+  }
+]
